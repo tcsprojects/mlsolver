@@ -1,3 +1,12 @@
+## v1.6
+
+- Use PGSolver 5.0, whose library is wrapped as `Pgsolver`; the module
+  that connects mlsolver to it is renamed to `Pgsolverbackend`
+- Require OCaml 4.12 or later
+- Drop the unused dependency on `num`
+- Test on OCaml 4.12, 4.14 and 5.5 in CI
+
+
 ## v1.5
 
 - Change from OASIS to DUNE

@@ -24,5 +24,5 @@ let enum_partial_solvers = Pgsolversregistry.enum_partial_solvers
 let fold_partial_solvers = Pgsolversregistry.fold_partial_solvers
 
 let _ =
-    Pgsolver.register ();
+    Pgsolverbackend.register ();
     Externalpgsolver.register ();;

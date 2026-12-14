@@ -118,8 +118,8 @@ let total_transform game =
 	
 	
 let header =
-		"Modal Logic Solver 1.4\n" ^
-		"Authors: Oliver Friedmann (University of Munich) and Martin Lange (University of Kassel), 2008-2017\n\n"
+		"Modal Logic Solver 1.6\n" ^
+		"Authors: Oliver Friedmann (University of Munich) and Martin Lange (University of Kassel), 2008-2026\n\n"
 
 let _ =
 	SimpleArgs.parsedef speclist (fun f -> formula_string := f) (header ^ "Usage: mlsolver [options] [formula]\n" ^
