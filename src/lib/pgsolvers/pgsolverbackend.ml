@@ -1,3 +1,4 @@
+open Pgsolver ;;
 open Solvers ;;
 
 open Paritygame;;
