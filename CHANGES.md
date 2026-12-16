@@ -1,3 +1,12 @@
+## v1.6.1
+
+- Install the `mlsolver` command and the generators (as
+  `mlsolver-ctlstarsudoku`, `mlsolver-elevatorts`, `mlsolver-ltmcparitybuechi`,
+  `mlsolver-mucalcsudoku`, `mlsolver-pdlsudoku`, `mlsolver-philosophersts`)
+  with opam; before, only the library was installed
+- Update the README
+
+
 ## v1.6
 
 - Use PGSolver 5.0, whose library is wrapped as `Pgsolver`; the module

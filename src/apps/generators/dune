@@ -1,5 +1,7 @@
 (executables
  (names ctlstarsudoku elevatorts ltmcparitybuechi mucalcsudoku pdlsudoku philosophersts)
+ (public_names mlsolver-ctlstarsudoku mlsolver-elevatorts mlsolver-ltmcparitybuechi mlsolver-mucalcsudoku mlsolver-pdlsudoku mlsolver-philosophersts)
+ (package mlsolver)
  (modules ctlstarsudoku elevatorts ltmcparitybuechi mucalcsudoku pdlsudoku philosophersts)
  (libraries mlsolver)
  (flags (:standard -w -32))
