@@ -1,5 +1,7 @@
 (executables
  (names mlsolver)
+ (public_names mlsolver)
+ (package mlsolver)
  (modules mlsolver)
  (libraries mlsolver)
  (flags (:standard -w -33))

@@ -1,6 +1,6 @@
 (lang dune 3.18)
 (name mlsolver)
-(version 1.6)
+(version 1.6.1)
 
 (generate_opam_files true)
 

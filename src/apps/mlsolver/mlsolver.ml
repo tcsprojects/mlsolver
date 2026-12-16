@@ -118,7 +118,7 @@ let total_transform game =
 	
 	
 let header =
-		"Modal Logic Solver 1.6\n" ^
+		"Modal Logic Solver 1.6.1\n" ^
 		"Authors: Oliver Friedmann (University of Munich) and Martin Lange (University of Kassel), 2008-2026\n\n"
 
 let _ =
